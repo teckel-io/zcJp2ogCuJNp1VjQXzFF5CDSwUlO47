@@ -491,6 +491,7 @@
 
         <div class="eyebrow">User Guide</div>
         <h1>Benedict &mdash; User Guide &amp; Best Practices</h1>
+        <p><small><strong>Updated 26 December 2026</strong> &middot; guide version 2026.12.26 &middot; describes Benedict as of server build 808 and voice service 1.276.0</small></p>
         <p class="lede">
             Benedict is your voice (and or text based) compliance assistant. He listens (you can type, too),
             fills in your forms, shows them on screen, and emails the finished paperwork
@@ -640,6 +641,17 @@
                 guide works either way; typing is especially handy for email addresses and
                 serial numbers.
             </p>
+            <h3>Voice on and off</h3>
+            <p>
+                While a conversation is running and a form is open, <strong>Voice on</strong>
+                (the button at the top of the form) means Benedict reads each question aloud and
+                listens for your answer; you can still tap or type at any time. Press it for
+                <strong>Voice off</strong>: Benedict stops asking out loud and the form waits for
+                you to tap or type. Press it again to turn the voice back on.
+                <strong>Voice stays on until you press <em>Voice off</em></strong>, however the
+                form was opened &mdash; by asking Benedict, or by tapping it in your directory or
+                the search box &mdash; and he starts on its questions as soon as it opens.
+            </p>
             <h3>Mute</h3>
             <p>
                 While a conversation is on, Benedict is listening. If someone walks in, or a
@@ -694,6 +706,7 @@
                 <li><strong>Start filling.</strong> Once Benedict has the form, he&rsquo;ll walk through it question-by-question &mdash; OR you can volunteer many answers in one breath. Volunteering is recommended; it&rsquo;s faster and cheaper.</li>
                 <li><strong>See it on screen whenever you like.</strong> Ask <em>&ldquo;show me the form&rdquo;</em> to open the viewer on the right. It shows the form as it stands &mdash; including your in-progress entry &mdash; and it updates itself whenever something changes, so new answers appear on their own shortly after you say them. There&rsquo;s a small <strong>Refresh</strong> button just above the viewer if you ever want to be certain you&rsquo;re looking at the latest version.</li>
                 <li><strong>Make corrections any time.</strong> Tell Benedict <em>&ldquo;change question 7 to no&rdquo;</em> or <em>&ldquo;the answer to age is 34.&rdquo;</em> He&rsquo;ll overwrite the previous value.</li>
+                <li><strong>When Benedict checks an answer with you.</strong> Sometimes he reads an answer back before recording it &mdash; <em>&ldquo;Just to confirm the &hellip;: &lsquo;&hellip;&rsquo; &mdash; say yes and I&rsquo;ll record it, or give me the right answer&rdquo;</em>, or for a date <em>&ldquo;that&rsquo;s Friday 14 October 2026 &mdash; is that right?&rdquo;</em> Say <em>&ldquo;yes&rdquo;</em> and he records it. If it is wrong, give the right answer instead: he records that, not what he heard. Until you say yes, that answer is not saved.</li>
                 <li><strong>Skip PII when you&rsquo;d rather not share it.</strong> If a question asks for a personal detail (patient name, date of birth, contact info) and you&rsquo;d prefer to leave it blank, say <em>&ldquo;skip this one, please.&rdquo;</em> Benedict will leave that field blank and continue. The form will still submit.</li>
                 <li><strong>Read it through, then submit.</strong> When all required fields are filled, Benedict will offer to submit. Before you say <em>&ldquo;yes, please&rdquo;</em>, ask him to show the form on screen and check it reads the way you meant &mdash; this is the last point at which a mistake is easy to fix. Say <em>&ldquo;yes, please&rdquo;</em> or <em>&ldquo;submit it, please&rdquo;</em> and he&rsquo;ll email the finished paperwork (a PDF plus the original document format) to your practice&rsquo;s registered address. He always double-checks with you before sending anything to a different address.</li>
             </ol>
@@ -1346,7 +1359,8 @@
                 He&rsquo;ll open a fresh editable copy with that change applied.
                 <strong>You can make more changes</strong> &mdash; ask for as many as
                 you need before saying <em>&ldquo;submit it, please.&rdquo;</em> The original
-                submission stays in the audit trail; the new copy supersedes it.
+                submission stays in the audit trail; the new copy supersedes it and carries a
+                link back to it, so it is always clear which submission it corrects.
             </p>
             <p>
                 Every submission is also preserved as a permanent, tamper-evident record
@@ -1739,7 +1753,9 @@
                 conversation ends by itself, with a few seconds to press <strong>Keep
                 talking</strong> if you did not mean it. Or press <strong>End
                 conversation</strong>. Closing the page is fine too: anything Benedict
-                confirmed as recorded is saved. When the session&rsquo;s total is ready, it
+                confirmed as recorded is saved. If you end while he is asking a question, or
+                before you have said yes to an answer he read back, that question is simply left
+                unanswered: answer it next time you open the form. When the session&rsquo;s total is ready, it
                 appears at the top of the page.
             </p>
         </section>
